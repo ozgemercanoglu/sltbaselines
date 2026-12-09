@@ -15,4 +15,4 @@ model:
   transformer:  ../mbart_models/Phoenix/MBart_trimmed
   visual_encoder: ../mbart_models/Phoenix/mytran
   sign_proj: True
-  sign_proj_normalization: LN
+  sign_proj_normalization: BN
